@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contacto com a Creative Arts e peça o seu orçamento pelo WhatsApp ou e-mail.">
+    <title>Contacto | Creative Arts</title>
+    <link rel="icon" type="image/png" href="images/logo1.png" id="favicon-link">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body data-page="contacto">
+
+    <!-- MENU -->
+    <nav>
+        <img src="images/logo1.png" alt="Logótipo Creative Arts" class="logo" id="nav-logo">
+        <a href="index.html" id="nav-home">Home</a>
+        <a href="Serviços.html" id="nav-servicos">Serviços</a>
+        <a href="Sobrenos.html" id="nav-sobre">Sobre Nós</a>
+        <a href="Contacto.html" class="active" id="nav-contacto">Contacto</a>
+    </nav>
+
+    <!-- FORMULÁRIO -->
+    <div class="formulario">
+        <img src="images/logo2.png" alt="Creative Arts" class="form-logo" id="ct-form-logo">
+        <h2 id="ct-titulo">Pedir Orçamento</h2>
+        <p id="ct-subtitulo">
+            Preencha os campos abaixo e enviaremos o seu pedido diretamente para o nosso WhatsApp.
+        </p>
+
+        <form id="formWhatsApp">
+            <label for="nome" id="ct-label-nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite o seu nome" autocomplete="name" required>
+
+            <label for="email" id="ct-label-email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+
+            <label for="telefone" id="ct-label-telefone">Telefone / WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="+238 000 0000" autocomplete="tel">
+
+            <label for="servico" id="ct-label-servico">Serviço pretendido</label>
+            <select id="servico" name="servico" required>
+                <option value="" selected disabled>Selecione um serviço</option>
+                <option value="Design Gráfico">Design Gráfico</option>
+                <option value="Criação de Logótipos">Criação de Logótipos</option>
+                <option value="Cartões de Visita">Cartões de Visita</option>
+                <option value="Panfletos e Cartazes">Panfletos e Cartazes</option>
+                <option value="Artes para Redes Sociais">Artes para Redes Sociais</option>
+                <option value="Impressão">Impressão</option>
+                <option value="Fotocópias">Fotocópias</option>
+                <option value="Digitalização">Digitalização</option>
+                <option value="Outro">Outro</option>
+            </select>
+
+            <label for="mensagem" id="ct-label-mensagem">Detalhes do pedido</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva quantidades, tamanhos ou ideias para o seu projeto..."></textarea>
+
+            <button type="submit" id="ct-btn-enviar">Enviar Pedido pelo WhatsApp →</button>
+
+            <small id="ct-nota-rodape">
+                Resposta rápida em menos de 24 horas.
+            </small>
+        </form>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p id="footer-copyright">© 2026 Creative Arts - Todos os direitos reservados.</p>
+        <p>
+            Contacto:
+            <a href="mailto:creativeartes711@gmail.com" id="footer-email">creativeartes711@gmail.com</a>
+            <span id="footer-telefone">| +238 599 7628</span>
+        </p>
+
+        <div class="redes">
+            <a href="https://www.instagram.com/creative_arts.ofc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" id="link-instagram">
+                <img src="images/insta.png" alt="Instagram" id="img-instagram">
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok" id="link-tiktok">
+                <img src="images/tik.png" alt="TikTok" id="img-tiktok">
+            </a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" id="link-facebook">
+                <img src="images/face.png" alt="Facebook" id="img-facebook">
+            </a>
+        </div>
+
+        <div class="patrocínio">
+            <img src="images/logor.png" alt="Logótipo Creative Arts" id="footer-logo">
+        </div>
+    </footer>
+
+    <!-- ENVIO PARA WHATSAPP -->
+    <script>
+        document.getElementById("formWhatsApp").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const nome = document.getElementById("nome").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const telefone = document.getElementById("telefone").value.trim();
+            const servico = document.getElementById("servico").value;
+            const mensagem = document.getElementById("mensagem").value.trim();
+
+            const numero = (window.__CREATIVE_GERAL__ && window.__CREATIVE_GERAL__.whatsapp_numero) || "2385997628";
+
+            const texto = `Olá, Creative Arts! Gostaria de solicitar um orçamento.
+
+*Nome:* ${nome}
+*E-mail:* ${email}
+*Telefone:* ${telefone || "Não indicado"}
+*Serviço:* ${servico}
+*Detalhes:* ${mensagem || "Não especificado"}`;
+
+            const link = "https://wa.me/" + numero + "?text=" + encodeURIComponent(texto);
+            window.open(link, "_blank");
+        });
+    </script>
+    <script src="site-loader.js"></script>
+</body>
+</html>
