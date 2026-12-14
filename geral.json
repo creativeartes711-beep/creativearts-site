@@ -1,0 +1,23 @@
+{
+  "nome_marca": "Creative Arts",
+  "logo_menu": "images/logo1.png",
+  "logo_formulario": "images/logo2.png",
+  "logo_rodape": "images/logor.png",
+  "favicon": "images/logo1.png",
+  "menu_home": "Home",
+  "menu_servicos": "Serviços",
+  "menu_sobre": "Sobre Nós",
+  "menu_contacto": "Contacto",
+  "whatsapp_numero": "2385997628",
+  "whatsapp_texto_flutuante": "WhatsApp",
+  "whatsapp_mensagem_padrao": "Olá! Gostaria de pedir um orçamento na Creative Arts.",
+  "email": "creativeartes711@gmail.com",
+  "telefone_exibicao": "+238 599 7628",
+  "instagram_url": "https://www.instagram.com/creative_arts.ofc/",
+  "instagram_icone": "images/insta.png",
+  "tiktok_url": "https://www.tiktok.com/",
+  "tiktok_icone": "images/tik.png",
+  "facebook_url": "https://www.facebook.com/",
+  "facebook_icone": "images/face.png",
+  "copyright": "© 2026 Creative Arts - Todos os direitos reservados."
+}

@@ -1,0 +1,30 @@
+{
+  "meta_title": "Serviços | Creative Arts",
+  "meta_description": "Conheça os serviços de Design Gráfico, Impressão, Fotocópias e Digitalização da Creative Arts.",
+  "capa_imagem": "images/capa2.jpeg",
+  "capa_titulo": "Nossos Serviços",
+  "capa_subtitulo": "Design e Criatividade",
+  "capa_descricao": "Soluções de design gráfico, impressão rápida e fotocópias para empresas, estudantes e particulares.",
+  "capa_botao_texto": "Ver Serviços",
+  "secao_titulo": "O Que Fazemos",
+  "secao_subtitulo": "Qualidade, rapidez e atenção ao detalhe em cada projeto.",
+  "lista_servicos": [
+    {
+      "imagem": "images/12.jpeg",
+      "titulo": "Design Gráfico",
+      "descricao": "Criamos logótipos, identidades visuais, cartões de visita, cartazes, panfletos e artes profissionais para redes sociais."
+    },
+    {
+      "imagem": "images/14.jpeg",
+      "titulo": "Impressão Rápida",
+      "descricao": "Impressão de documentos, trabalhos académicos, convites e materiais promocionais nos formatos A6 a A3 com acabamento nítido."
+    },
+    {
+      "imagem": "images/13.jpeg",
+      "titulo": "Fotocópias e Digitalização",
+      "descricao": "Serviços ágeis de fotocópias a preto e branco ou a cores e digitalização de documentos em alta resolução."
+    }
+  ],
+  "botao_whatsapp_texto": "Fale Connosco pelo WhatsApp",
+  "botao_whatsapp_mensagem": "Olá! Gostaria de saber mais sobre os serviços da Creative Arts."
+}

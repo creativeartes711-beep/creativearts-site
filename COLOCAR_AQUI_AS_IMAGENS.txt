@@ -1,0 +1,1 @@
+Coloca nesta pasta todas as imagens originais do site: logo1.png, logo2.png, capa.png, 1.jpeg, 2.jpeg, 4.jpeg, 5.png, 6.png, 7.png, 8.png, 12.jpeg, 13.jpeg, 14.jpeg, insta.png, tik.png, face.png, perfil.jpeg, nadine.jpeg e silvano.jpeg.

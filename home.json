@@ -1,0 +1,129 @@
+{
+  "meta_title": "Creative Arts | Design Gráfico & Impressão",
+  "meta_description": "Creative Arts - Soluções completas de design gráfico, impressão rápida, fotocópias e digitalização para empresas e particulares.",
+  "capa_imagem": "images/capa2.jpeg",
+  "capa_titulo": "Creative Arts",
+  "capa_subtitulo": "Experiências Digitais & Gráficas",
+  "capa_descricao": "Soluções completas de design gráfico, impressão rápida e serviços de fotocópia para impulsionar o seu negócio ou projeto académico.",
+  "capa_botao1_texto": "Nossos Serviços",
+  "capa_botao1_link": "Serviços.html",
+  "capa_botao2_texto": "Pedir Orçamento",
+  "capa_botao2_link": "Contacto.html",
+  "portfolio_titulo": "Nossos Projetos",
+  "portfolio_subtitulo": "Alguns dos trabalhos de identidade visual, cartazes e materiais gráficos desenvolvidos pela nossa equipa.",
+  "portfolio_itens": [
+    {
+      "imagem": "images/1.jpeg",
+      "titulo": "Projeto Creative Arts 1"
+    },
+    {
+      "imagem": "images/2.jpeg",
+      "titulo": "Projeto Creative Arts 2"
+    },
+    {
+      "imagem": "images/4.jpeg",
+      "titulo": "Projeto Creative Arts 3"
+    },
+    {
+      "imagem": "images/7.png",
+      "titulo": "Projeto Creative Arts 4"
+    },
+    {
+      "imagem": "images/8.png",
+      "titulo": "Projeto Creative Arts 5"
+    },
+    {
+      "imagem": "images/6.png",
+      "titulo": "Projeto Creative Arts 6"
+    },
+    {
+      "imagem": "images/9.jpeg",
+      "titulo": "Projeto Creative Arts 7"
+    },
+    {
+      "imagem": "images/10.jpeg",
+      "titulo": "Projeto Creative Arts 8"
+    },
+    {
+      "imagem": "images/11.jpeg",
+      "titulo": "Projeto Creative Arts 9"
+    },
+    {
+      "imagem": "images/20.jpeg",
+      "titulo": "Projeto Creative Arts 10"
+    },
+    {
+      "imagem": "images/21.png",
+      "titulo": "Projeto Creative Arts 11"
+    },
+    {
+      "imagem": "images/22.jpeg",
+      "titulo": "Projeto Creative Arts 12"
+    }
+  ],
+  "estatisticas_titulo": "Resultados que Inspiram Confiança",
+  "estatisticas_itens": [
+    {
+      "numero": "20+",
+      "legenda": "Projetos Entregues"
+    },
+    {
+      "numero": "15+",
+      "legenda": "Clientes Satisfeitos"
+    },
+    {
+      "numero": "100%",
+      "legenda": "Dedicação Criativa"
+    },
+    {
+      "numero": "24h",
+      "legenda": "Tempo de Resposta"
+    }
+  ],
+  "depoimentos_titulo": "O Que Dizem os Nossos Clientes",
+  "depoimentos_subtitulo": "A satisfação de quem confia no nosso trabalho todos os dias.",
+  "depoimentos_itens": [
+    {
+      "foto": "images/junior.png",
+      "texto": "Atendimento muito profissional, criativo e com entrega rápida. Recomendo sem dúvida!",
+      "nome": "Júnior Tavares",
+      "estrelas": "★★★★★"
+    },
+    {
+      "foto": "images/20.jpeg",
+      "texto": "A Creative Arts deu vida à identidade visual do meu negócio com muita qualidade e atenção aos detalhes.",
+      "nome": "Cliente Satisfeito",
+      "estrelas": "★★★★★"
+    },
+    {
+      "foto": "images/nook.jpeg",
+      "texto": "Excelente qualidade de impressão e rapidez no atendimento. Voltarei a trabalhar convosco!",
+      "nome": "Cliente Satisfeito",
+      "estrelas": "★★★★★"
+    }
+  ],
+  "faq_titulo": "Perguntas Frequentes",
+  "faq_subtitulo": "Tire as suas dúvidas sobre os nossos prazos, formatos e serviços.",
+  "faq_itens": [
+    {
+      "pergunta": "Que serviços oferecem?",
+      "resposta": "Oferecemos design gráfico completo, impressão a cores e preto e branco, fotocópias e digitalização de documentos.",
+      "aberto": true
+    },
+    {
+      "pergunta": "Que tamanhos de impressão estão disponíveis?",
+      "resposta": "Realizamos impressões em vários formatos, desde o tamanho A6 até ao A3, em diversos tipos de papel.",
+      "aberto": false
+    },
+    {
+      "pergunta": "Fazem logótipos e cartões de visita?",
+      "resposta": "Sim! Criamos logótipos profissionais, identidade visual, cartões de visita, panfletos, cartazes e artes para redes sociais.",
+      "aberto": false
+    },
+    {
+      "pergunta": "Como posso pedir um orçamento?",
+      "resposta": "Pode preencher o nosso formulário na página de Contacto, falar connosco pelo WhatsApp (+238 599 7628) ou enviar um e-mail para creativeartes711@gmail.com.",
+      "aberto": false
+    }
+  ]
+}

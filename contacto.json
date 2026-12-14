@@ -1,0 +1,29 @@
+{
+  "meta_title": "Contacto | Creative Arts",
+  "meta_description": "Entre em contacto com a Creative Arts e peça o seu orçamento pelo WhatsApp ou e-mail.",
+  "titulo": "Pedir Orçamento",
+  "subtitulo": "Preencha os campos abaixo e enviaremos o seu pedido diretamente para o nosso WhatsApp.",
+  "label_nome": "Nome completo",
+  "placeholder_nome": "Digite o seu nome",
+  "label_email": "E-mail",
+  "placeholder_email": "seuemail@exemplo.com",
+  "label_telefone": "Telefone / WhatsApp",
+  "placeholder_telefone": "+238 000 0000",
+  "label_servico": "Serviço pretendido",
+  "placeholder_servico": "Selecione um serviço",
+  "opcoes_servicos": [
+    "Design Gráfico",
+    "Criação de Logótipos",
+    "Cartões de Visita",
+    "Panfletos e Cartazes",
+    "Artes para Redes Sociais",
+    "Impressão",
+    "Fotocópias",
+    "Digitalização",
+    "Outro"
+  ],
+  "label_mensagem": "Detalhes do pedido",
+  "placeholder_mensagem": "Descreva quantidades, tamanhos ou ideias para o seu projeto...",
+  "texto_botao": "Enviar Pedido pelo WhatsApp →",
+  "nota_rodape": "Resposta rápida em menos de 24 horas."
+}

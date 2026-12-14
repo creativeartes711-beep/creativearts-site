@@ -1,209 +1,24 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Creative Arts - Soluções completas de design gráfico, impressão rápida, fotocópias e digitalização para empresas e particulares.">
-    <title>Creative Arts | Design Gráfico & Impressão</title>
-    <link rel="icon" type="image/png" href="images/logo1.png" id="favicon-link">
-    <link rel="stylesheet" href="index.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Painel Administrativo | Creative Arts</title>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
-
-<body data-page="home">
-
-    <!-- MENU -->
-    <nav>
-        <img src="images/logo1.png" alt="Logótipo Creative Arts" class="logo" id="nav-logo">
-        <a href="index.html" class="active" id="nav-home">Home</a>
-        <a href="Serviços.html" id="nav-servicos">Serviços</a>
-        <a href="Sobrenos.html" id="nav-sobre">Sobre Nós</a>
-        <a href="Contacto.html" id="nav-contacto">Contacto</a>
-    </nav>
-
-    <!-- CAPA -->
-    <div class="capa">
-        <img src="images/capa2.jpeg" alt="Creative Arts - Experiências digitais e gráficas" id="home-capa-img">
-        <div class="Emcima">
-            <h1 id="home-capa-titulo">
-                Creative Arts
-                <span>Experiências Digitais & Gráficas</span>
-            </h1>
-            <p id="home-capa-desc">
-                Soluções completas de design gráfico, impressão rápida e serviços de fotocópia para impulsionar o seu negócio ou projeto académico.
-            </p>
-            <div class="botao">
-                <a href="Serviços.html" class="button" id="home-capa-btn1">Nossos Serviços</a>
-                <a href="Contacto.html" class="button-outline" id="home-capa-btn2">Pedir Orçamento</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- PORTFÓLIO -->
-    <section class="galeria">
-        <div class="introducao">
-            <h2 id="home-portfolio-titulo">Nossos Projetos</h2>
-            <p id="home-portfolio-subtitulo">Alguns dos trabalhos de identidade visual, cartazes e materiais gráficos desenvolvidos pela nossa equipa.</p>
-        </div>
-
-        <div class="fotos" id="galeria-fotos">
-            <img src="images/1.jpeg" alt="Projeto Creative Arts 1">
-            <img src="images/2.jpeg" alt="Projeto Creative Arts 2">
-            <img src="images/4.jpeg" alt="Projeto Creative Arts 3">
-            <img src="images/7.png" alt="Projeto Creative Arts 4">
-            <img src="images/8.png" alt="Projeto Creative Arts 5">
-            <img src="images/6.png" alt="Projeto Creative Arts 6">
-            <img src="images/9.jpeg" alt="Projeto Creative Arts 7">
-            <img src="images/10.jpeg" alt="Projeto Creative Arts 8">
-            <img src="images/11.jpeg" alt="Projeto Creative Arts 9">
-            <img src="images/20.jpeg" alt="Projeto Creative Arts 10">
-            <img src="images/21.png" alt="Projeto Creative Arts 11">
-            <img src="images/22.jpeg" alt="Projeto Creative Arts 12">
-        </div>
-    </section>
-
-    <!-- LIGHTBOX PARA AMPLIAR IMAGENS -->
-    <div class="lightbox" id="lightbox">
-        <span class="lightbox-fechar" id="lightbox-fechar">&times;</span>
-        <img src="" alt="Projeto Ampliado" id="lightbox-img">
-    </div>
-
-    <!-- ESTATÍSTICAS -->
-    <section class="estatisticas">
-        <h2 id="home-stats-titulo">Resultados que Inspiram Confiança</h2>
-        <div class="numeros" id="home-stats-numeros">
-            <div>
-                <h3>20+</h3>
-                <p>Projetos Entregues</p>
-            </div>
-            <div>
-                <h3>15+</h3>
-                <p>Clientes Satisfeitos</p>
-            </div>
-            <div>
-                <h3>100%</h3>
-                <p>Dedicação Criativa</p>
-            </div>
-            <div>
-                <h3>24h</h3>
-                <p>Tempo de Resposta</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- DEPOIMENTOS -->
-    <section>
-        <div class="introducao">
-            <h2 id="home-dep-titulo">O Que Dizem os Nossos Clientes</h2>
-            <p id="home-dep-subtitulo">A satisfação de quem confia no nosso trabalho todos os dias.</p>
-        </div>
-
-        <div class="depoimentos" id="home-depoimentos-lista">
-            <div class="cliente">
-                <img src="images/junior.png" alt="Júnior Tavares">
-                <p>"Atendimento muito profissional, criativo e com entrega rápida. Recomendo sem dúvida!"</p>
-                <span>Júnior Tavares</span>
-                <p class="estrelas">★★★★★</p>
-            </div>
-
-            <div class="cliente">
-                <img src="images/20.jpeg" alt="Cliente Creative Arts">
-                <p>"A Creative Arts deu vida à identidade visual do meu negócio com muita qualidade e atenção aos detalhes."</p>
-                <span>Cliente Satisfeito</span>
-                <p class="estrelas">★★★★★</p>
-            </div>
-
-            <div class="cliente">
-                <img src="images/nook.jpeg" alt="Silvano Monteiro">
-                <p>"Excelente qualidade de impressão e rapidez no atendimento. Voltarei a trabalhar convosco!"</p>
-                <span>Cliente Satisfeito</span>
-                <p class="estrelas">★★★★★</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- PERGUNTAS FREQUENTES -->
-    <section class="faq">
-        <div class="introducao">
-            <h2 id="home-faq-titulo">Perguntas Frequentes</h2>
-            <p id="home-faq-subtitulo">Tire as suas dúvidas sobre os nossos prazos, formatos e serviços.</p>
-        </div>
-
-        <div id="home-faq-lista">
-            <details class="pergunta" open>
-                <summary>Que serviços oferecem?</summary>
-                <p>Oferecemos design gráfico completo, impressão a cores e preto e branco, fotocópias e digitalização de documentos.</p>
-            </details>
-
-            <details class="pergunta">
-                <summary>Que tamanhos de impressão estão disponíveis?</summary>
-                <p>Realizamos impressões em vários formatos, desde o tamanho A6 até ao A3, em diversos tipos de papel.</p>
-            </details>
-
-            <details class="pergunta">
-                <summary>Fazem logótipos e cartões de visita?</summary>
-                <p>Sim! Criamos logótipos profissionais, identidade visual, cartões de visita, panfletos, cartazes e artes para redes sociais.</p>
-            </details>
-
-            <details class="pergunta">
-                <summary>Como posso pedir um orçamento?</summary>
-                <p>Pode preencher o nosso formulário na página de Contacto, falar connosco pelo WhatsApp (+238 599 7628) ou enviar um e-mail para creativeartes711@gmail.com.</p>
-            </details>
-        </div>
-    </section>
-
-    <!-- BOTÃO WHATSAPP FLUTUANTE -->
-    <a href="https://wa.me/2385997628?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20na%20Creative%20Arts."
-       class="whatsapp-flutuante"
-       id="whatsapp-flutuante"
-       target="_blank"
-       rel="noopener noreferrer">
-        WhatsApp
-    </a>
-
-    <!-- RODAPÉ -->
-    <footer>
-        <p id="footer-copyright">© 2026 Creative Arts - Todos os direitos reservados.</p>
-        <p>
-            Contacto:
-            <a href="mailto:creativeartes711@gmail.com" id="footer-email">creativeartes711@gmail.com</a>
-            <span id="footer-telefone">| +238 599 7628</span>
-        </p>
-
-        <div class="redes">
-            <a href="https://www.instagram.com/creative_arts.ofc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" id="link-instagram">
-                <img src="images/insta.png" alt="Instagram" id="img-instagram">
-            </a>
-            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok" id="link-tiktok">
-                <img src="images/tik.png" alt="TikTok" id="img-tiktok">
-            </a>
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" id="link-facebook">
-                <img src="images/face.png" alt="Facebook" id="img-facebook">
-            </a>
-        </div>
-
-        <div class="patrocínio">
-            <img src="images/logor.png" alt="Logótipo Creative Arts" id="footer-logo">
-        </div>
-    </footer>
-
-    <!-- SCRIPT LIGHTBOX -->
-    <script>
-        const lightbox = document.getElementById("lightbox");
-        const lightboxImg = document.getElementById("lightbox-img");
-        const fechar = document.getElementById("lightbox-fechar");
-
-        document.querySelectorAll("#galeria-fotos img").forEach(img => {
-            img.addEventListener("click", () => {
-                lightboxImg.src = img.src;
-                lightbox.classList.add("aberto");
-            });
-        });
-
-        fechar.addEventListener("click", () => lightbox.classList.remove("aberto"));
-        lightbox.addEventListener("click", (e) => {
-            if (e.target === lightbox) lightbox.classList.remove("aberto");
-        });
-    </script>
-    <script src="site-loader.js"></script>
+<body>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+  </script>
 </body>
 </html>
